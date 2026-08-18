@@ -1,0 +1,127 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyPXfIjmLp1KOUdCtnO183Pb",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/Treasure-Tbb/coding-class/blob/coding-class/2nd_codebook\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "3zrB4FSYDp0N",
+        "outputId": "71bca500-f39f-482a-8fda-cd04d32f56d7"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "hello, World Hey World\n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"hello, World\",\"Hey\",\"World\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "X = 110\n",
+        "name = \"wongyel\"\n",
+        "print(f\"Our Winer is {name} and the score is {X}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "y05KRRiVEnK_",
+        "outputId": "5401be95-7aa9-4a2a-bbd9-ad85d834ec83"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Our Winer is wongyel and the score is 110\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "H = input(\"What Food Do You Like\")\n",
+        "print(f\"WOW! {H} That Sound Delicious\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "yYJD92_-F9Bk",
+        "outputId": "a3e0599b-21a1-4d2f-81e8-144f11656b07"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "What Food Do You Likehot dogs\n",
+            "WOW! hot dogs That Sound Delicious\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import keyword\n",
+        "print(f\"i'm am printing all the keywords{keyword.kwlist}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "eOxvW81kG5LB",
+        "outputId": "30de6314-1c32-4d7e-8b28-4361ac82e3a4"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "i'm am printing all the keywords['False', 'None', 'True', 'and', 'as', 'assert', 'async', 'await', 'break', 'class', 'continue', 'def', 'del', 'elif', 'else', 'except', 'finally', 'for', 'from', 'global', 'if', 'import', 'in', 'is', 'lambda', 'nonlocal', 'not', 'or', 'pass', 'raise', 'return', 'try', 'while', 'with', 'yield']\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
