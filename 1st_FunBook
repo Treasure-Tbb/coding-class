@@ -1,0 +1,45 @@
+{
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/Treasure-Tbb/coding-class/blob/Fun/1st_FunBook\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "WiSpUjPvZww3"
+      },
+      "outputs": [],
+      "source": [
+        "H = input(\"Hello *You Feel Like You Need To Say Hi* \\n \").lower()\n",
+        "if H in (\"hi\", \"hello\"):\n",
+        "    print(f\"Thank You For Saying {H}\")\n",
+        "else:\n",
+        "    print(\"I Don't Like You\")"
+      ]
+    }
+  ],
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyM0m8fFUQ3zFVUKYUCT24KN",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "display_name": "Python 3",
+      "name": "python3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 0
+}
