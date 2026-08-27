@@ -1,0 +1,56 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyN/CA5hdQLTAlS/WvpbUGfu",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/Treasure-Tbb/coding-class/blob/Homework/3_HomeCodeBook\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 19,
+      "metadata": {
+        "id": "bdTYKNsG1602",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "09eae9de-f5e5-4693-c0e9-22080fce80b3"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "congratulations\n",
+            "CONGRATULATIONS\n"
+          ]
+        }
+      ],
+      "source": [
+        "w = \"congratulations\"\n",
+        "print(f\"{w}\")\n",
+        "print(f\"{w.upper()}\")"
+      ]
+    }
+  ]
+}
