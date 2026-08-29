@@ -1,0 +1,117 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyMN7UZEOTuPQkaHIcplleje",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/Treasure-Tbb/coding-class/blob/coding-class/CodeBook_4\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 3,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "L3D4cAV9pfmP",
+        "outputId": "5c9e5a8e-74c0-45fa-bff8-28b6aff37ca6"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "68.0\n"
+          ]
+        }
+      ],
+      "source": [
+        "#98, 94, 41, 96, and 11.\n",
+        "t1 = 98\n",
+        "t2 = 94\n",
+        "t3 = 41\n",
+        "t4 = 96\n",
+        "t5 = 11\n",
+        "avg = (t1 + t2 + t3 + t4 + t5) / 5\n",
+        "print(f\"{avg}\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = int(input (\"The Cash And Amonte \"))\n",
+        "note1 = a//100\n",
+        "note2 = (a%100)//50\n",
+        "note3 = ((a%100)%50)//10\n",
+        "print(f\"You Have {a} = 100$ - {note1} 50$ - {note2} 10$ - {note3}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "6FyZgIDEqi_4",
+        "outputId": "85fbdba0-9753-471a-810d-e32f05291da4"
+      },
+      "execution_count": 20,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "The Cash And Amonte 160\n",
+            "You Have 160 = 100$ - 1 50$ - 1 10$ - 1\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#maths, science, Hindi and English.\n",
+        "math = 30\n",
+        "science = 70\n",
+        "hindi = 50\n",
+        "english = 60\n",
+        "p = (math+science+hindi+english)/400*100\n",
+        "print(f\"{p}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "mqoLvw8nteUO",
+        "outputId": "3d16d0f9-ac70-41c0-d99f-140d8f9f0d26"
+      },
+      "execution_count": 21,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "52.5\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
