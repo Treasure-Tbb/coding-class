@@ -1,0 +1,88 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyMp6bzqwUJA3ZTgWRSwi5MU",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/Treasure-Tbb/coding-class/blob/Homework/5_And_6_CodeHomeBook\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 43,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "VIWJUP5JQBvZ",
+        "outputId": "17bd49e7-a61c-4cc9-8894-ba9f37a10c36"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Put First Input = 3\n",
+            "Put 2nd Input = 2\n",
+            "1.5\n"
+          ]
+        }
+      ],
+      "source": [
+        "#I used AI of the float :()\n",
+        "one = float(input(\"Put First Input = \"))\n",
+        "two = float(input(\"Put 2nd Input = \"))\n",
+        "ave = (one / two)\n",
+        "print(f\"{ave}\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#used ai for int\n",
+        "heat = int(input(\"How Much Heat \"))\n",
+        "if heat >= 35:\n",
+        "  print(\"light\")\n",
+        "else:\n",
+        "  print(\"Big\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "6X5uP0nU7RE6",
+        "outputId": "d177a47a-8b6d-4370-df72-f9740d8c67e6"
+      },
+      "execution_count": 46,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "How Much Heat 34\n",
+            "Big\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
